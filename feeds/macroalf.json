@@ -1,14 +1,14 @@
 {
  "source": "macroalf",
- "fetched_at": "2026-12-08T05:21:03.194286+00:00",
- "checked_at": "2026-12-11T23:51:26.088898+00:00",
- "ok": false,
+ "fetched_at": "2026-12-12T15:00:41.265453+00:00",
+ "checked_at": "2026-12-12T15:00:41.265453+00:00",
+ "ok": true,
  "url_used": "https://themacrocompass.substack.com/feed",
  "keep_days": 30,
- "raw_count": 0,
+ "raw_count": 20,
  "foreign_count": 0,
  "newest_published": "2026-07-13T07:14:51+00:00",
  "kept_count": 0,
- "error": "HTTPError: 402 Client Error: Payment Required for url: https://rss.app/feeds/eGT8EYReWt302sdv.xml",
+ "error": null,
  "items": []
 }
