@@ -1,16 +1,22 @@
 {
  "source": "netinterest",
- "fetched_at": "2026-12-12T15:00:41.265453+00:00",
- "checked_at": "2026-12-12T15:00:41.265453+00:00",
+ "fetched_at": "2026-12-13T06:34:04.531670+00:00",
+ "checked_at": "2026-12-13T06:34:04.531670+00:00",
  "ok": true,
  "url_used": "https://www.netinterest.co/feed",
  "keep_days": 30,
  "raw_count": 20,
  "foreign_count": 0,
- "newest_published": "2026-12-04T17:30:14+00:00",
- "kept_count": 4,
+ "newest_published": "2026-12-12T17:16:04+00:00",
+ "kept_count": 5,
  "error": null,
  "items": [
+  {
+   "title": "Nvidia’s Unwind",
+   "link": "https://www.netinterest.co/p/nvidias-unwind",
+   "published": "2026-12-12T17:16:04+00:00",
+   "content": "An occasional theme of this newsletter is that inside every company there’s a bank dying to get out. We’ve dissected a few here before: Starbucks, Carnival Corporation, Delta Air Lines, SoftBank (clue in the name there), CoreWeave . As highlighted in our manifesto in May 2020, the OG was Enron. “You’re the only financial institution that cannot produce a balance sheet or cash-flow statement with their earnings,” hedge fund manager Richard Grubman told the CEO of what everyone thought was an energy company. 1 \n Nvidia is the latest company whose inner bank is now outgrowing its host. In its quarterly filing released this week, it revealed:\n It has a large principal investing business , with equity investments worth $114 billion at the end of October, plus commitments of $31 billion. The portfolio was assembled “to enhance our growth opportunities, cultivate our ecosystem and strengthen our competitive position.” It covers a mix of public and private holdings, including positions in OpenAI, Anthropic, SpaceX, Intel, CoreWeave, Nebius Group and IREN. The portfolio accounts for 54% of shareholders’ equity.\n It advances commitments to fund its customers’ operations. By the end of October, it had signed deals to backstop $32 billion of revenue at neocloud companies, the data center firms that rent out its chips. Under the agreements, neoclouds buy Nvidia products and, in return, Nvidia commits to rent capacity from them if they are unable to sell to third-party customers at better rates.\n It offers guarantees to ease customers’ access to credit markets. It has agreed to stand behind $3.5 billion of funding that neoclouds have raised to build data center infrastructure. “We may be required to make payments to third parties if certain partners default on their obligations,” the company states. Neoclouds have placed $712 million in escrow to partially mitigate the exposure. For its AI lab customers, the guarantees are even greater. Nvidia has extended a guarantee of $105 billion to help OpenAI secure data center capacity at a planned site in Pike County, Ohio. Until OpenAI secures a credit rating of A- or higher, Nvidia will step in to pay any shortfall in lease payments. The initial guarantee covers 4.25 gigawatts of IT load but Nvidia has an option to provide additional credit support on a further 3.8 gigawatts. 2 \n Some call it the central bank of AI; I’ve likened it more to Fannie Mae or Freddie Mac given its role as guarantor. Either way, it’s clear that Nvidia has emerged as the hub through which much of the money funding AI now flows. So what happens when that hub starts to pull back?\n “We have the whole ecosystem somewhat at risk in that we have one company which is incredibly dominant, which has played not just a technology role, it’s played a financing role,” said Marc Rowan of Apollo this week.\n Rowan suggests we’re in the midst not just of a technology transition but of a business model transition. “People loved automobiles, but they couldn’t afford what Ford and GM were producing, and so you had GMAC and Ford Motor Credit. People loved new jets, and you have Airbus and Boeing, and you ended up with all the aircraft leasing companies… This market will eventually regularize. People want the capacity. They want the chips. They cannot necessarily afford $50 billion per gigawatt. And so the industry grew up entrepreneurially and financed this thing entrepreneurially. It will eventually get to a more standardized set of outcomes.”\n As that happens there will be winners and losers. The original aircraft leasing company, Guinness Peat Aviation, collapsed in 1992 after pulling its IPO (🚨 foreshadowing alert). Its founder, Tony Ryan, put orders in for hundreds of new planes – the largest single batch of aircraft orders ever placed at the time – putting himself at the mercy of funding markets just as the industry hit a downturn. Today, the top 10 lessors own 45% of the leased fleet, most of them backed by banks, sovereigns or an investment-grade balance sheet.\n By way of preview, there are around 150 neoclouds operating in the market today. To see how it shakes out for them, for SpaceX, for SoftBank and for others in the Nvidia orbit, read on.\n\n Read more"
+  },
   {
    "title": "Zero Balance",
    "link": "https://www.netinterest.co/p/zero-balance",
